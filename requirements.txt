@@ -1,0 +1,9 @@
+fastapi 
+numpy
+pandas
+streamlit
+matplotlib
+uvicorn
+pydantic
+markdown
+mdit_plain.renderer

@@ -1,0 +1,19 @@
+[project]
+name = "uv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.135.1",
+    "markdown",
+    "markdown-it-py",
+    "matplotlib>=3.10.8",
+    "mdit-plain",
+    "numpy>=2.4.3",
+    "openai>=2.29.0",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.5",
+    "streamlit>=1.55.0",
+    "uvicorn>=0.42.0",
+]
